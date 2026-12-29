@@ -4,7 +4,7 @@ import { SITE_URL } from "@/lib/seo"
 export const dynamic = "force-static"
 
 // Public pages only: /her-story (redirect) and /review (unlisted) are noindex.
-const routes = ["", "/my-story", "/career", "/impact", "/publications", "/global-leaders", "/work-with-me", "/speaker-request"]
+const routes = ["", "/my-story", "/career", "/impact", "/publications", "/global-leaders", "/work-with-me", "/speaker-request", "/privacy"]
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((route) => ({

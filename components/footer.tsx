@@ -62,6 +62,9 @@ export function Footer() {
         </ul>
         <div className="flex flex-col items-center gap-1.5 px-7 pb-7 text-center text-xs text-brand-on-navy-muted">
           <p>&copy; 2026 Prof. Toyin Tofade. All rights reserved.</p>
+          <Link href="/privacy" className="underline transition-colors duration-150 hover:text-brand-gold-on-navy">
+            Privacy Policy
+          </Link>
           <a
             href="https://favored.digital/"
             target="_blank"
