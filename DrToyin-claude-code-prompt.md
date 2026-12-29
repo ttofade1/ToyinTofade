@@ -1,7 +1,7 @@
 # Claude Code Prompt — Dr. Toyin Tofade Website Revisions
 
 > Copy everything below the line into Claude Code, run from the root of the
-> `option1` site repo. Make sure `Dr. Toyin Tofade Website Copy and Sources.md`
+> `ToyinTofade` site repo. Make sure `Dr. Toyin Tofade Website Copy and Sources.md`
 > is present in the repo (or point Claude Code to its path).
 
 ---
@@ -12,7 +12,7 @@ You are editing the personal/professional website for **Dr. Toyin Tofade** —
 President Emerita of Albany College of Pharmacy and Health Sciences (ACPHS),
 former Dean of the Howard University College of Pharmacy, author, and pharmacist.
 The live site is published via GitHub Pages at
-`https://ttofade1.github.io/option1/`. Work in this repo; do not touch anything
+`https://toyintofade.com`. Work in this repo; do not touch anything
 outside it.
 
 The tone is presidential, institutional, and legacy-driven. Preserve the
