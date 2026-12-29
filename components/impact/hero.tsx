@@ -40,7 +40,7 @@ export function ImpactHero() {
               isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
             }`}
           >
-            The measure of a leader is what she builds for others
+            The measure of a leader is what she builds for people and institutions
           </h1>
           <p
             className={`text-navy-muted text-lg leading-relaxed transition-all duration-700 delay-200 ${

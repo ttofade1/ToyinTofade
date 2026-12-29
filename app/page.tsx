@@ -12,9 +12,9 @@ import { ReviewsSection } from "@/components/home/reviews-section"
 import { CTASection } from "@/components/home/cta-section"
 
 export const metadata: Metadata = pageMetadata({
-  title: "Prof. Toyin Tofade | President Emerita, Executive Coach & Advisor",
+  title: "Prof. Toyin Tofade | President Emerita, Coach & Enterprise Consultant",
   description:
-    "Prof. Toyin Tofade is President Emerita of Albany College of Pharmacy and Health Sciences, an executive coach, board advisor, and global healthcare leader.",
+    "Prof. Toyin Tofade is President Emerita of Albany College of Pharmacy and Health Sciences, an executive coach, enterprise consultant, and board advisor.",
   path: "/",
 })
 

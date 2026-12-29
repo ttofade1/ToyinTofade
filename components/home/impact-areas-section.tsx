@@ -4,7 +4,7 @@ import { Eyebrow } from "@/components/home/brand"
 const areas = [
   { n: "I", title: "Higher Education Leadership", body: "Institutional transformation, academic innovation, sustainable growth, and accreditation excellence." },
   { n: "II", title: "Governance & Board Leadership", body: "Strategic advisory, nonprofit and corporate board service, and mission-driven leadership." },
-  { n: "III", title: "Executive Coaching & Consulting", body: "Empowering high-performing leaders and teams across business, higher education, and healthcare." },
+  { n: "III", title: "Executive Coaching & Enterprise Consulting", body: "Empowering high-performing leaders and teams across business, higher education, and healthcare." },
   { n: "IV", title: "Policy & Advocacy", body: "Evidence-based policy, regulatory engagement, and global health diplomacy." },
   { n: "V", title: "Healthcare Strategy", body: "Workforce development, interprofessional education, and strategic growth." },
 ]
