@@ -4,6 +4,10 @@ import './globals.css'
 import { withBasePath } from "@/lib/base-path"
 import { SITE_NAME, SITE_URL } from "@/lib/seo"
 
+// Cloudflare Web Analytics site token (Cloudflare dashboard → Analytics & Logs → Web Analytics → toyintofade.com).
+// The beacon is only added to the page when a token is set.
+const CLOUDFLARE_ANALYTICS_TOKEN = "31da12a517944c7f962fcdc92ff52843"
+
 const playfair = Playfair_Display({ 
   subsets: ["latin"],
   variable: '--font-playfair',
@@ -120,6 +124,13 @@ export default function RootLayout({
       <body className="font-sans antialiased">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         {children}
+        {CLOUDFLARE_ANALYTICS_TOKEN && (
+          <script
+            type="module"
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: CLOUDFLARE_ANALYTICS_TOKEN })}
+          />
+        )}
       </body>
     </html>
   )
