@@ -14,6 +14,11 @@ const rows: { src: string; caption: string }[][] = [
     { src: "/howard-highlights-banner.jpeg", caption: "Howard University College of Pharmacy" },
     { src: "/howard-faculty-group.jpeg", caption: "Howard University College of Pharmacy" },
   ],
+  [
+    { src: "/DrToyinEscalator.png", caption: "Students cheering on the way to the inauguration ceremony at ACPHS" },
+    { src: "/acphs-inauguration-trustees.jpg", caption: "With the ACPHS Board of Trustees at the inauguration" },
+    { src: "/inauguration-students.jpg", caption: "With ACPHS students at the inauguration" },
+  ],
 ]
 
 export function MyStoryPhotoStrip() {
