@@ -7,6 +7,7 @@ export const PHOTO_SIZES: Record<string, [number, number]> = {
   "/SF_PBweb-14.jpg": [2000, 1625],
   "/SF_PBweb-22.jpg": [1625, 2000],
   "/SF_PGweb-6.jpg": [2000, 1625],
+  "/UMB.jpeg": [4032, 3024],
   "/aacp-colleagues.jpeg": [1600, 1200],
   "/acphs-inauguration-trustees.jpg": [980, 552],
   "/aacp-council-of-deans.jpeg": [2048, 692],
